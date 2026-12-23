@@ -15,6 +15,8 @@
 ## 📝 Recent Writing
 
 <!-- BEGIN_RECENT_WRITING -->
+* [从重邮镜像站限速事件想到的：各地镜像站怎样分担下载压力？](https://blog.csdn.net/P_LarT/article/details/172892187) - 2026-12-22: <small>*一座镜像站限速了，把大家都引向另一座空闲站，可能很快又会排起长队。能否沿用现有的下载入口，让各校自己决定可以多接多少请求，再由各地分别安排分流？本文从一次系统镜...*</small>
+* [把分组条件变成列号，用一次 np.bincount 统计前景和背景](https://blog.csdn.net/P_LarT/article/details/172886672) - 2026-12-22: <small>*本文提出一种高效统计前景与背景灰度直方图的方法：通过将灰度值与分组标签（前景/背景）编码为唯一索引（2 * pred + gt），利用 np.bincount ...*</small>
 * [容器内存显示 100%、进程莫名被 Killed 解决方案](https://blog.csdn.net/P_LarT/article/details/168455100) - 2026-10-19: <small>*在AutoDL容器中推理模型时，尽管实际进程内存占用仅0.4GB，但因页缓存占用了88.5GB，导致平台监控误判内存使用率达100%，进而发送SIGKILL强制...*</small>
 * [奇妙的9：为什么 9x9=81 而 8+1=9？](https://blog.csdn.net/P_LarT/article/details/163668936) - 2026-08-11: <small>*这篇文章探讨了十进制数字9的奇妙性质，即9的倍数各位数字之和最终会得到9。作者从数学角度解释了这一现象，揭示了其本质是十进制位值系统与模9运算之间的天然关系。通...*</small>
 * [Agent Skills | 技能生成、优化与生命周期管理](https://blog.csdn.net/P_LarT/article/details/161591890) - 2026-06-01: <small>*本文围绕四篇关于"智能体技能"的研究论文展开讨论，探讨了在不频繁修改模型权重的情况下，如何将可复用的过程性知识作为外部技能，成为智能体持续改进的主要载体。四篇论...*</small>
@@ -23,8 +25,6 @@
 * [深度隐式层 | 深度平衡模型 (Deep Equilibrium, DEQ)](https://blog.csdn.net/P_LarT/article/details/161484956) - 2026-05-28: <small>*深度平衡（DEQ）模型是一种新兴的隐式层架构，通过寻找神经网络迭代过程的不动点来实现计算。该模型将传统深度网络视为无限层迭代的平衡状态，使用单层即可表达任意深度...*</small>
 * [深度隐式层 | 神经常微分方程](https://blog.csdn.net/P_LarT/article/details/161483951) - 2026-05-28: <small>*本文介绍了如何使用微分方程求解器构建连续时间或连续深度的神经网络模型。详细说明了构建ODE-Net的关键步骤：定义动力学函数、使用odeint求解器，以及通过v...*</small>
 * [深度隐式层 | 隐式函数与自动微分](https://blog.csdn.net/P_LarT/article/details/161462959) - 2026-05-27: <small>*本文探讨了不动点求解器的高效微分方法。通过隐函数定理提出了一种避免传统自动微分内存消耗过大的新方法，即利用不动点方程的特性直接计算梯度。文章为优化算法和隐式层的...*</small>
-* [深度隐式层 | 从显式层到隐式层](https://blog.csdn.net/P_LarT/article/details/161462554) - 2026-05-27: <small>*本文介绍了深度学习中的隐式层概念，与传统显式层不同，隐式层通过指定输出应满足的条件而非直接计算步骤来定义。文章以自注意力层为例说明显式层的典型实现方式，然后引入...*</small>
-* [循环推理模型：把思考搬进隐空间](https://blog.csdn.net/P_LarT/article/details/161423640) - 2026-05-26: <small>*循环推理模型（RRM）提出了一种新的AI推理范式，将部分计算从显式token序列转移到隐空间中进行。传统大模型通过增加token数量来延长推理，而RRM通过在隐...*</small>
 <!-- END_RECENT_WRITING -->
 
 View the archives @ [csdn@p_lart](https://blog.csdn.net/p_lart).
